@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Choose your favourite Brașov attractions for this visit." name="description"/>
+  <title>
+   My Places | Beyond the Legends
+  </title>
+  <link href="css/style.css" rel="stylesheet"/>
+  <script defer="True" src="js/script.js">
+  </script>
+ </head>
+ <body>
+  <div class="container">
+   <header>
+    <div id="logo">
+     <h1>
+      <a class="brand" href="index.html">
+       TRANSYLVANIA
+       <small>
+        BEYOND THE LEGENDS
+       </small>
+      </a>
+     </h1>
+     <button aria-label="Menu" class="burger" id="burger">
+      <span class="line">
+      </span>
+      <span class="line">
+      </span>
+      <span class="line">
+      </span>
+     </button>
+    </div>
+    <nav id="nav">
+     <ul>
+      <li>
+       <a href="index.html">
+        Home
+       </a>
+      </li>
+      <li>
+       <a href="attractions.html">
+        Attractions
+       </a>
+      </li>
+      <li>
+       <a class="current" href="favourites.html">
+        My Places
+       </a>
+      </li>
+      <li>
+       <a href="about.html">
+        About
+       </a>
+      </li>
+      <li>
+       <a href="contact.html">
+        Contact
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </header>
+   <main class="wrap" id="main-content">
+    <section class="page-content">
+     <h2 class="page-title">
+      My Places
+     </h2>
+     <p>
+      Choose favourites below. Your selection lasts until you leave or reload this page.
+     </p>
+     <p>
+      Selected:
+      <span id="total">
+       0
+      </span>
+     </p>
+     <p id="savedMessage">
+     </p>
+     <a href="attractions.html">
+      Explore more attractions
+     </a>
+     <div class="cards">
+      <article class="card" id="card1">
+       <img alt="Photograph of Black Church" src="media/images/place1.jpg"/>
+       <div class="content">
+        <p class="tag">
+         Landmark · Old Town
+        </p>
+        <h2>
+         Black Church
+        </h2>
+        <p>
+         A Gothic church at the heart of the historic city.
+        </p>
+        <div class="card-actions">
+        <button id="detailBtn1" onclick="showDetails(1)">
+         View details
+        </button>
+        <button id="save1" onclick="toggleFavourite(1)">
+         Add to favourites
+        </button>
+        </div>
+        <div class="details closed" id="detail1">
+         <p>
+          Look for its impressive stone architecture and check visitor opening hours before entering.
+         </p>
+        </div>
+       </div>
+      </article>
+      <article class="card" id="card2">
+       <img alt="Photograph of Council Square" src="media/images/place2.jpg"/>
+       <div class="content">
+        <p class="tag">
+         Culture · Piața Sfatului
+        </p>
+        <h2>
+         Council Square
+        </h2>
+        <p>
+         A lively historic square surrounded by colourful merchant houses.
+        </p>
+        <div class="card-actions">
+        <button id="detailBtn2" onclick="showDetails(2)">
+         View details
+        </button>
+        <button id="save2" onclick="toggleFavourite(2)">
+         Add to favourites
+        </button>
+        </div>
+        <div class="details closed" id="detail2">
+         <p>
+          Explore the pedestrian streets and the former council house in the centre.
+         </p>
+        </div>
+       </div>
+      </article>
+      <article class="card" id="card3">
+       <img alt="Photograph of Catherine’s Gate" src="media/images/place3.jpg"/>
+       <div class="content">
+        <p class="tag">
+         Landmark · Șchei entrance
+        </p>
+        <h2>
+         Catherine’s Gate
+        </h2>
+        <p>
+         A historic gateway with a distinctive turreted roof.
+        </p>
+        <div class="card-actions">
+        <button id="detailBtn3" onclick="showDetails(3)">
+         View details
+        </button>
+        <button id="save3" onclick="toggleFavourite(3)">
+         Add to favourites
+        </button>
+        </div>
+        <div class="details closed" id="detail3">
+         <p>
+          Admire the exterior and continue towards the old fortifications.
+         </p>
+        </div>
+       </div>
+      </article>
+      <article class="card" id="card4">
+       <img alt="Photograph of White Tower" src="media/images/place4.jpg"/>
+       <div class="content">
+        <p class="tag">
+         History · Warthe Hill
+        </p>
+        <h2>
+         White Tower
+        </h2>
+        <p>
+         A medieval defensive tower overlooking the old town.
+        </p>
+        <div class="card-actions">
+        <button id="detailBtn4" onclick="showDetails(4)">
+         View details
+        </button>
+        <button id="save4" onclick="toggleFavourite(4)">
+         Add to favourites
+        </button>
+        </div>
+        <div class="details closed" id="detail4">
+         <p>
+          The uphill walk offers views across the rooftops; wear suitable shoes.
+         </p>
+        </div>
+       </div>
+      </article>
+      <article class="card" id="card5">
+       <img alt="Photograph of Black Tower" src="media/images/place5.jpg"/>
+       <div class="content">
+        <p class="tag">
+         History · Warthe Hill
+        </p>
+        <h2>
+         Black Tower
+        </h2>
+        <p>
+         A stone watchtower above the historic centre.
+        </p>
+        <div class="card-actions">
+        <button id="detailBtn5" onclick="showDetails(5)">
+         View details
+        </button>
+        <button id="save5" onclick="toggleFavourite(5)">
+         Add to favourites
+        </button>
+        </div>
+        <div class="details closed" id="detail5">
+         <p>
+          Follow the hillside paths for views of the Black Church.
+         </p>
+        </div>
+       </div>
+      </article>
+      <article class="card" id="card6">
+       <img alt="Photograph of Mount Tâmpa" src="media/images/place6.jpg"/>
+       <div class="content">
+        <p class="tag">
+         Nature · Tâmpa mountain
+        </p>
+        <h2>
+         Mount Tâmpa
+        </h2>
+        <p>
+         A forested mountain rising directly above Brașov.
+        </p>
+        <div class="card-actions">
+        <button id="detailBtn6" onclick="showDetails(6)">
+         View details
+        </button>
+        <button id="save6" onclick="toggleFavourite(6)">
+         Add to favourites
+        </button>
+        </div>
+        <div class="details closed" id="detail6">
+         <p>
+          Check trail conditions and cable car availability before visiting.
+         </p>
+        </div>
+       </div>
+      </article>
+      <article class="card" id="card7">
+       <img alt="Photograph of First Romanian School" src="media/images/place7.jpg"/>
+       <div class="content">
+        <p class="tag">
+         Museum · Șchei
+        </p>
+        <h2>
+         First Romanian School
+        </h2>
+        <p>
+         A museum celebrating Romanian education and printing.
+        </p>
+        <div class="card-actions">
+        <button id="detailBtn7" onclick="showDetails(7)">
+         View details
+        </button>
+        <button id="save7" onclick="toggleFavourite(7)">
+         Add to favourites
+        </button>
+        </div>
+        <div class="details closed" id="detail7">
+         <p>
+          Visit the historic school near Saint Nicholas Church; check opening hours.
+         </p>
+        </div>
+       </div>
+      </article>
+      <article class="card" id="card8">
+       <img alt="Photograph of Weavers’ Bastion" src="media/images/place8.jpg"/>
+       <div class="content">
+        <p class="tag">
+         Museum · Old Town walls
+        </p>
+        <h2>
+         Weavers’ Bastion
+        </h2>
+        <p>
+         A fortified bastion associated with the historic weavers’ guild.
+        </p>
+        <div class="card-actions">
+        <button id="detailBtn8" onclick="showDetails(8)">
+         View details
+        </button>
+        <button id="save8" onclick="toggleFavourite(8)">
+         Add to favourites
+        </button>
+        </div>
+        <div class="details closed" id="detail8">
+         <p>
+          Discover the defensive architecture and check exhibition availability.
+         </p>
+        </div>
+       </div>
+      </article>
+      <article class="card" id="card9">
+       <img alt="Photograph of Solomon’s Rocks" src="media/images/place9.jpg"/>
+       <div class="content">
+        <p class="tag">
+         Nature · Upper Șchei
+        </p>
+        <h2>
+         Solomon’s Rocks
+        </h2>
+        <p>
+         A wooded valley with dramatic limestone formations.
+        </p>
+        <div class="card-actions">
+        <button id="detailBtn9" onclick="showDetails(9)">
+         View details
+        </button>
+        <button id="save9" onclick="toggleFavourite(9)">
+         Add to favourites
+        </button>
+        </div>
+        <div class="details closed" id="detail9">
+         <p>
+          Enjoy the walking paths and take care on uneven ground.
+         </p>
+        </div>
+       </div>
+      </article>
+     </div>
+    </section>
+   </main>
+   <footer>
+    <div class="wrap">
+     Beyond the Legends · Brașov, Romania ·
+     <span id="today">
+     </span>
+     <p>
+      Student city guide ·
+      <a href="contact.html">
+       Contact
+      </a>
+     </p>
+    </div>
+    
+   </footer>
+  </div>
+ </body>
+</html>
