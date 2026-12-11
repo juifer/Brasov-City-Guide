@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Discover nine attractions in Brașov, Romania, with live weather and a photo gallery." name="description"/>
+<title>
+   Discover Brașov | Beyond the Legends
+  </title>
+<link href="css/style.css" rel="stylesheet"/>
+<script defer="True" src="js/script.js">
+</script>
+</head>
+<body>
+<div class="container">
+<header>
+<div id="logo">
+<h1>
+<a class="brand" href="index.html">
+       TRANSYLVANIA
+       <small>
+        BEYOND THE LEGENDS
+       </small>
+</a>
+</h1>
+<button aria-label="Menu" class="burger" id="burger">
+<span class="line">
+</span>
+<span class="line">
+</span>
+<span class="line">
+</span>
+</button>
+</div>
+<nav id="nav">
+<ul>
+<li>
+<a class="current" href="index.html">
+        Home
+       </a>
+</li>
+<li>
+<a href="attractions.html">
+        Attractions
+       </a>
+</li>
+<li>
+<a href="favourites.html">
+        My Places
+       </a>
+</li>
+<li>
+<a href="about.html">
+        About
+       </a>
+</li>
+<li>
+<a href="contact.html">
+        Contact
+       </a>
+</li>
+</ul>
+</nav>
+</header>
+<main class="wrap" id="main-content">
+<section class="page-content">
+<section class="hero">
+
+
+
+
+
+<div class="hero-copy"><p class="tag">ROMANIA / TRANSYLVANIA / BRAȘOV</p><h2 class="page-title">Discover<br/>Brașov.</h2><p>
+       Step into Transylvania’s medieval heart, where colourful squares, Gothic landmarks and forested mountain trails meet.
+      </p><a class="button" href="attractions.html">
+       Explore attractions
+      </a></div><img alt="Historic Council Square in Brașov" src="media/images/place2.jpg"/></section>
+<section class="travel-intro">
+ <div class="travel-heading">
+  <p class="tag">THE CITY / THE EXPERIENCE</p>
+  <h2>Discover the heart of Transylvania</h2>
+  <p class="travel-lead">Medieval streets. Mountain landscapes. A city worth exploring.</p>
+ </div>
+ <div class="travel-columns">
+  <div class="travel-column"><h3>A city shaped by history</h3><p>Surrounded by the Southern Carpathians, Brașov brings together medieval architecture, lively public squares and mountain scenery. The historic centre is ideal for exploring on foot, with colourful buildings, narrow streets and traces of the city's former defensive walls.</p></div>
+  <div class="travel-column"><h3>From the square to the summit</h3><p>Spend time in Council Square, discover the Gothic Black Church and explore the towers and gates that once protected the city. For a change of scenery, the wooded slopes of Mount Tâmpa offer views across the rooftops, while Solomon’s Rocks provides a peaceful escape into nature.</p></div>
+ </div>
+ <div class="travel-note"><p>Whether you enjoy history, photography, local food or outdoor adventures, Brașov offers a memorable introduction to Transylvania. Use this guide to discover nine attractions and choose your favourite places.</p><a href="attractions.html">Discover all nine attractions</a></div>
+</section>
+<section class="weather">
+<h2>
+       Live temperature in Brașov
+      </h2>
+<p id="temp">
+       Loading…
+      </p>
+<p id="weatherMsg">
+</p>
+<p id="updated">
+</p>
+<p>
+<a href="https://open-meteo.com/">
+        Weather data by Open-Meteo
+       </a>
+</p>
+<button id="refreshBtn">
+       Refresh
+      </button>
+</section>
+<h2>
+      Three places to begin
+     </h2>
+<div class="cards">
+<article class="card" id="card1">
+<img alt="Photograph of Black Church" src="media/images/place1.jpg"/>
+<div class="content">
+<p class="tag">
+         Landmark · Old Town
+        </p>
+<h2>
+         Black Church
+        </h2>
+<p>
+         A Gothic church at the heart of the historic city.
+        </p>
+<button id="detailBtn1" onclick="showDetails(1)">
+         View details
+        </button>
+<div class="details closed" id="detail1">
+<p>
+          Look for its impressive stone architecture and check visitor opening hours before entering.
+         </p>
+</div>
+</div>
+</article>
+<article class="card" id="card2">
+<img alt="Photograph of Council Square" src="media/images/place2.jpg"/>
+<div class="content">
+<p class="tag">
+         Culture · Piața Sfatului
+        </p>
+<h2>
+         Council Square
+        </h2>
+<p>
+         A lively historic square surrounded by colourful merchant houses.
+        </p>
+<button id="detailBtn2" onclick="showDetails(2)">
+         View details
+        </button>
+<div class="details closed" id="detail2">
+<p>
+          Explore the pedestrian streets and the former council house in the centre.
+         </p>
+</div>
+</div>
+</article>
+<article class="card" id="card6">
+<img alt="Photograph of Mount Tâmpa" src="media/images/place6.jpg"/>
+<div class="content">
+<p class="tag">
+         Nature · Tâmpa mountain
+        </p>
+<h2>
+         Mount Tâmpa
+        </h2>
+<p>
+         A forested mountain rising directly above Brașov.
+        </p>
+<button id="detailBtn6" onclick="showDetails(6)">
+         View details
+        </button>
+<div class="details closed" id="detail6">
+<p>
+          Check trail conditions and cable car availability before visiting.
+         </p>
+</div>
+</div>
+</article>
+</div>
+<section class="gallery">
+<h2>
+       A closer look at Brașov
+      </h2>
+<img alt="Photograph of Black Church" id="myImages" src="media/images/place1.jpg"/>
+<div class="gallery-controls">
+<p id="caption">
+       Photo 1 of 9
+      </p>
+<div class="gallery-buttons">
+<button id="prevBtn">
+       Previous
+      </button>
+<button id="nextBtn">
+       Next
+      </button>
+</div>
+</div>
+</section>
+<section>
+<h2>
+       Choose your background
+      </h2>
+<button class="green">
+       Forest
+      </button>
+<button class="blue">
+       Midnight
+      </button>
+<button class="reset">
+       Original
+      </button>
+</section>
+</section>
+</main>
+<footer>
+<div class="wrap">
+     Beyond the Legends · Brașov, Romania ·
+     <span id="today">
+</span>
+<p>
+      Student city guide ·
+      <a href="contact.html">
+       Contact
+      </a>
+</p>
+</div>
+
+</footer>
+</div>
+</body>
+</html>
